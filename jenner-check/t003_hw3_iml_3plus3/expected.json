@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T18:19:13Z",
+  "_captured_run_id": "r_43ce9ad210e54e819a3f44fda02960db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC IML",
+    "NOTE: PROC SORT data=Triptridata",
+    "NOTE: Read 96 rows from Triptridata."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

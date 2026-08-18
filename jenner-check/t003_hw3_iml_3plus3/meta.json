@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hw3_iml_3plus3",
+  "source_file": "HW3/HW3.sas",
+  "source_blob_sha": "3d1b131ec419b5505e7eb39dcbcd5f004decffdb",
+  "source_commit": "0f874747edf5d7087fa85f0c31e6d0b0f7efe064",
+  "notes": "HW3 Question 1: a PROC IML implementation of the classic 3+3 dose-escalation design for a Phase I oncology trial, with hand-written IML functions (updata, TriPTri, SimulOneTriPTri, SimulTriPTri) simulating trials and estimating the MTD. Nrep reduced from 2000 to 16 (6 dose levels x 16 reps = 96 rows) to fit the bundle's row cap; simulation logic, all IML functions, and downstream PROC SORT/UNIVARIATE/FREQ unchanged. The original hardcoded 'ODS PDF FILE=' local-path line was dropped since it isn't part of the analysis logic."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw6_power_diff",
+  "source_file": "HW6/HW6.sas",
+  "source_blob_sha": "0b1f07d0c4e26a875fcc4e282b28fffda69a6344",
+  "source_commit": "0f874747edf5d7087fa85f0c31e6d0b0f7efe064",
+  "notes": "HW6: a sequence of PROC POWER twosamplemeans calls (sample-size, power, and non-inferiority calculations) reproducing the two published-study power analyses (Deng et al., Turkova et al.) from the assignment. Verbatim from the source file, minus the DATA-step / PROC TTEST simulation macro further down (kept out of this bundle for diversity against t004, which already exercises that same %diff-shaped macro pattern from HW5)."
+}

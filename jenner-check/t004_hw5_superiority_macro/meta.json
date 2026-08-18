@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_hw5_superiority_macro",
+  "source_file": "HW5/HW5.sas",
+  "source_blob_sha": "f8dfede34e0da4badcc1c8743616db5d64518104",
+  "source_commit": "0f874747edf5d7087fa85f0c31e6d0b0f7efe064",
+  "notes": "HW5 Q2.1: the %superiority macro simulates two-arm normal outcome data and runs PROC TTEST by simulation replicate, then PROC FREQ to summarize the rejection rate against a two-sided pooled t-test -- used once to check power and once to check type I error. sampsize/n_sim reduced from 592/1000 to 8/1 per call to fit the hosted engine's execution budget (each call's ODS Graphics generation for PROC TTEST is the dominant per-call cost); the macro body and both invocations are otherwise unchanged."
+}

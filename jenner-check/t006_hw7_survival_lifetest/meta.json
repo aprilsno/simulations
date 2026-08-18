@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_hw7_survival_lifetest",
+  "source_file": "HW7/HW7.sas",
+  "source_blob_sha": "ee3a8c6e79b0d5db82ec44013abdd6b7f52ce73b",
+  "source_commit": "0f874747edf5d7087fa85f0c31e6d0b0f7efe064",
+  "notes": "HW7: PROC POWER twosamplesurvival sample-size calculation, then a simulated two-arm exponential survival dataset with censoring analyzed via PROC LIFETEST's STRATA log-rank test, summarized with PROC FREQ across replicates. n_sim/per-arm n reduced from 1000/916 to 3/5 to fit the hosted engine's execution budget. The original script used a single PROC LIFETEST call with a BY statement to iterate replicates; while self-checking this bundle we found the hosted engine does not emit the ODS OUTPUT HomTests= dataset when BY is combined with STRATA (filed upstream as a regression test, not mentioned further here). This bundle works around it by looping PROC LIFETEST once per replicate via a small %macro instead of BY -- identical statistics and the same per-replicate log-rank test, just called separately per replicate so it hits a path the engine currently handles correctly."
+}

@@ -1,0 +1,197 @@
+
+------------------------------------------------------- rep=1 --------------------------------------------------------
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+Trt              2  0 1     
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+                            The GLM Procedure                             
+                          Dependent Variable: y                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      3328.14885   3328.14885      1.11    0.3220
+Error                   8     23898.21943   2987.27743                    
+Corrected Total         9     27226.36827                                 
+
+R-Square  Coeff Var   Root MSE       y Mean
+--------  ---------  ---------  -----------
+0.122240   19.72276  54.655992  -277.121463
+
+Source          DF   Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ----------  -----------  --------  --------
+Trt              1  3328.14885   3328.14885      1.11    0.3220
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Trt              1   3328.14885   3328.14885      1.11    0.3220
+
+                   Parameter Estimates                   
+
+Parameter    Estimate  Standard Error   t Value  Pr > |t|
+---------  ----------  --------------  --------  --------
+Intercept  -254.77818        27.32800     -9.32    <.0001
+Trt 1       -37.23881        35.28029     -1.06    0.3220
+
+
+------------------------------------------------------- rep=2 --------------------------------------------------------
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+Trt              2  0 1     
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+                            The GLM Procedure                             
+                          Dependent Variable: y                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       595.12342    595.12342      0.19    0.6765
+Error                   8     25408.50398   3176.06300                    
+Corrected Total         9     26003.62740                                 
+
+R-Square  Coeff Var   Root MSE       y Mean
+--------  ---------  ---------  -----------
+0.022886   19.22829  56.356570  -293.091894
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+Trt              1  595.12342    595.12342      0.19    0.6765
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Trt              1    595.12342    595.12342      0.19    0.6765
+
+                   Parameter Estimates                   
+
+Parameter    Estimate  Standard Error   t Value  Pr > |t|
+---------  ----------  --------------  --------  --------
+Intercept  -285.37747        25.20342    -11.32    <.0001
+Trt 1       -15.42885        35.64302     -0.43    0.6765
+
+
+------------------------------------------------------- rep=1 --------------------------------------------------------
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+Trt              2  0 1     
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+                            The GLM Procedure                             
+                          Dependent Variable: y                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4     27065.33496   6766.33374    210.09    <.0001
+Error                   5       161.03332     32.20666                    
+Corrected Total         9     27226.36827                                 
+
+R-Square  Coeff Var  Root MSE       y Mean
+--------  ---------  --------  -----------
+0.994085    2.04787  5.675091  -277.121463
+
+Source          DF    Type I SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Trt              1   3328.14885   3328.14885    103.34    0.0002
+gender           1   4327.61983   4327.61983    134.37    <.0001
+age              1  19281.75354  19281.75354    598.69    <.0001
+BP               1    127.81274    127.81274      3.97    0.1030
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Trt              1      5.90665      5.90665      0.18    0.6863
+gender           1     12.93533     12.93533      0.40    0.5541
+age              1  11568.04421  11568.04421    359.18    <.0001
+BP               1    127.81274    127.81274      3.97    0.1030
+
+                  Parameter Estimates                   
+
+Parameter   Estimate  Standard Error   t Value  Pr > |t|
+---------  ---------  --------------  --------  --------
+Intercept  -45.12663        45.22443     -1.00    0.3642
+Trt 1        2.96820         6.93099      0.43    0.6863
+gender       3.30179         5.20996      0.63    0.5541
+age         -3.28828         0.17350    -18.95    <.0001
+BP          -1.07159         0.53792     -1.99    0.1030
+
+
+------------------------------------------------------- rep=2 --------------------------------------------------------
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+Trt              2  0 1     
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+                            The GLM Procedure                             
+                          Dependent Variable: y                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4     25893.16731   6473.29183    293.01    <.0001
+Error                   5       110.46008     22.09202                    
+Corrected Total         9     26003.62740                                 
+
+R-Square  Coeff Var  Root MSE       y Mean
+--------  ---------  --------  -----------
+0.995752    1.60367  4.700215  -293.091894
+
+Source          DF    Type I SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Trt              1    595.12342    595.12342     26.94    0.0035
+gender           1   2305.05384   2305.05384    104.34    0.0002
+age              1  22099.19827  22099.19827   1000.33    <.0001
+BP               1    893.79178    893.79178     40.46    0.0014
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Trt              1      0.00431      0.00431      0.00    0.9894
+gender           1      4.82694      4.82694      0.22    0.6599
+age              1  20415.08476  20415.08476    924.09    <.0001
+BP               1    893.79178    893.79178     40.46    0.0014
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  -4.07184        19.52776     -0.21    0.8431
+Trt 1      -0.04742         3.39586     -0.01    0.9894
+gender      1.65145         3.53302      0.47    0.6599
+age        -3.48494         0.11464    -30.40    <.0001
+BP         -1.42218         0.22359     -6.36    0.0014
+
+                                   Sample of significant reps (Trt-only model, Set 1)
+
+rep  Source  DF                SS               MS               FValue                ProbF
+  1  trt      1   3328.1488459662  3328.1488459662  1.1141077203395326   0.32202134034763913
+  1  Error    8  23898.2194285622  2987.2774285703  NaN                  NaN
+  2  trt      1     595.123420628    595.123420628  0.18737771296729308  0.676541421641207
+  2  Error    8  25408.5039764327  3176.0629970541  NaN                  NaN
+
+                                     Sample of significant reps (full model, Set 1)
+
+rep  Source  DF                SS                MS              FValue                 ProbF
+  1  trt      1      5.9066497985      5.9066497985  0.1833983772928839  0.6862894382533022
+  1  gender   1     12.9353280116     12.9353280116  0.4016351481808435  0.5541003371556406
+  1  age      1  11568.0442127691  11568.0442127691  359.18170357763006  7.536157813122589e-6
+  1  bp       1    127.8127417598    127.8127417598  3.968518574085015   0.10297148585467349
+  1  Error    5     161.033316808     32.2066633616  NaN                 NaN
+
+... 5 more observations (showing 5 of 10)
+

@@ -1,0 +1,30 @@
+                                                 5 random numbers from
+                                                 binomial distribution
+
+Random number
+            6
+            9
+            8
+            7
+            3
+
+                                                 5 random numbers from
+                                             negative binomial distribution
+
+Random number
+           87
+           44
+           81
+           85
+           91
+
+                                                 5 random numbers from
+                                                exponential distribution
+
+Random number
+ 1.4100683488
+ 0.0656525078
+ 2.5748614843
+ 6.4731017304
+ 4.0327662539
+
