@@ -1,0 +1,106 @@
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Distribution          Normal
+  Method                Exact
+  Test                  DIFF
+  Alpha                 0.05
+  Mean Difference       1.25
+  Standard Deviation    1.88
+  Sides                 2
+
+  Computed Results
+  ---------------------------------------------------------
+  Actual Power          0.903
+  N Per Group           49
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Distribution          Normal
+  Method                Exact
+  Test                  DIFF
+  Alpha                 0.05
+  Mean Difference       1.25
+  Standard Deviation    1.8
+  N Total               88
+  Sides                 2
+
+  Computed Results
+  ---------------------------------------------------------
+  N Total               88
+  Power                 0.896
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Distribution          Normal
+  Method                Exact
+  Test                  DIFF
+  Sides                 1
+  Alpha                 0.05
+  Mean Difference       0.08
+  N Total               1200
+
+  Computed Results
+  ---------------------------------------------------------
+  Standard Deviation    0.1183
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Distribution          Normal
+  Method                Exact
+  Test                  DIFF
+  Alpha                 0.05
+  Mean Difference       0.08
+  Standard Deviation    0.107
+  Sides                 2
+
+  Computed Results
+  ---------------------------------------------------------
+  Actual Power          0.900
+  N Per Group           603
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Distribution          Normal
+  Method                Exact
+  Test                  DIFF
+  Alpha                 0.05
+  Mean Difference       -0.4
+  Standard Deviation    2.46
+  N Total               1200
+  Sides                 2
+
+  Computed Results
+  ---------------------------------------------------------
+  N Total               1200
+  Power                 0.899
+
+

@@ -1,0 +1,107 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC POWER 1 analysis(es)
+
+NOTE: PROC POWER - TWOSAMPLESURVIVAL Analysis:
+NOTE:   Alpha: 0.05
+NOTE:   Computed: npergroup
+NOTE:   hazard_ratio: 1.7701
+NOTE:   log_hazard_ratio: 0.5711
+NOTE:   npergroup: 145
+NOTE:   total_n: 290
+NOTE:   power: 0.8000
+NOTE:   total_events_needed: 97
+NOTE:   prob_event: 0.3322
+NOTE: PROC POWER statement used.
+NOTE: DATA sim_data
+
+
+NOTE: Wrote sim_data (30 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _one_rep
+
+
+NOTE: Read 10 rows from sim_data.
+NOTE: Wrote _one_rep (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LIFETEST data=_one_rep
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: ODS OUTPUT: HomTests written to '_hom1'.
+NOTE: ODS plot written: survival_strata.spec.json
+NOTE: PROC LIFETEST completed.
+NOTE: DATA _hom1
+
+
+NOTE: Read 3 rows from _hom1.
+NOTE: Wrote _hom1 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _one_rep
+
+
+NOTE: Read 10 rows from sim_data.
+NOTE: Wrote _one_rep (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LIFETEST data=_one_rep
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: ODS OUTPUT: HomTests written to '_hom2'.
+NOTE: ODS plot written: survival_strata1.spec.json
+NOTE: PROC LIFETEST completed.
+NOTE: DATA _hom2
+
+
+NOTE: Read 3 rows from _hom2.
+NOTE: Wrote _hom2 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _one_rep
+
+
+NOTE: Read 10 rows from sim_data.
+NOTE: Wrote _one_rep (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LIFETEST data=_one_rep
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: ODS OUTPUT: HomTests written to '_hom3'.
+NOTE: ODS plot written: survival_strata2.spec.json
+NOTE: PROC LIFETEST completed.
+NOTE: DATA _hom3
+
+
+NOTE: Read 3 rows from _hom3.
+NOTE: Wrote _hom3 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Table_logrank
+
+
+NOTE: Read 3 rows from _hom1.
+NOTE: Read 3 rows from _hom2.
+NOTE: Read 3 rows from _hom3.
+NOTE: Wrote Table_logrank (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tests_rate
+
+
+NOTE: Read 3 rows from Table_logrank.
+NOTE: Wrote tests_rate (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

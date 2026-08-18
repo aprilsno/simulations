@@ -1,0 +1,99 @@
+                                                   The FREQ Procedure
+
+Table of bfany by case
+
+Frequency
+
+bfany |         0 |         1 |      Total
+------+-----------+-----------+-----------
+0     |         3 |         5 |          8
+------+-----------+-----------+-----------
+1     |         7 |         5 |         12
+------+-----------+-----------+-----------
+Total |        10 |        10 |         20
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.QUESTION1  
+Response Variable          case            
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Response Profile            
+    Probability modeled is case='1'     
+
+Ordered Value  case      Total Frequency
+-------------  --------  ---------------
+            1  0                      10
+            2  1                      10
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                29.726                    34.340
+SC                 30.722                    38.323
+-2 Log L           27.726                    26.340
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      1.3855         3      0.7089
+Score                 1.3423         3      0.7191
+Wald                  1.2564         3      0.7395
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    2.9120          6.4046           0.2067      0.6493
+bfany             1   -0.9607          1.3292           0.5224      0.4698
+age               1    0.0604          0.0922           0.4298      0.5121
+kcal              1   -0.0028          0.0041           0.4532      0.5008
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+bfany              0.383         0.028         5.178
+age                1.062         0.887         1.273
+kcal               0.997         0.989         1.005
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      64.0  Somers' D     0.280
+Percent Discordant      36.0  Gamma         0.280
+Percent Tied             0.0  Tau-a         0.147
+Pairs                    100  c             0.640
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Distribution          Normal
+  Method                Exact
+  Test                  DIFF
+  Alpha                 0.05
+  Mean Difference       0.34
+  N Total               352
+  Sides                 2
+
+  Computed Results
+  ---------------------------------------------------------
+  Standard Deviation    0.9812
+
+

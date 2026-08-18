@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw1_random_distributions",
+  "source_file": "HW1/HW1.sas",
+  "source_blob_sha": "5a773718a61e6242128d7a7ffb7d357ac1e1229e",
+  "source_commit": "0f874747edf5d7087fa85f0c31e6d0b0f7efe064",
+  "notes": "HW1 Q1 verbatim: generates 5 random draws each from Binomial, Negative Binomial, and Exponential distributions via rand(), then PROC PRINTs each. Fully self-contained, no edits needed beyond extracting this section from the full HW1.sas file."
+}

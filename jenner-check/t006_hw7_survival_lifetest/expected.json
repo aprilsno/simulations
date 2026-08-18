@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T18:19:13Z",
+  "_captured_run_id": "r_ffbb30eedf2a45af81da580237ccdedd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC POWER 1 analysis(es)",
+    "NOTE: PROC POWER - TWOSAMPLESURVIVAL Analysis:",
+    "NOTE:   Alpha: 0.05"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

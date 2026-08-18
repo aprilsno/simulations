@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw1_glm_simulation",
+  "source_file": "HW1/HW1.sas",
+  "source_blob_sha": "5a773718a61e6242128d7a7ffb7d357ac1e1229e",
+  "source_commit": "0f874747edf5d7087fa85f0c31e6d0b0f7efe064",
+  "notes": "HW1 Q2: simulates a linear-regression dataset and runs PROC GLM by rep, once with Trt-only and once with the full covariate set, keeping only significant reps via ODS OUTPUT. rep/ssize reduced from 500x300 to 2x10 to fit the hosted engine's execution budget (each BY-group GLM call generates ODS diagnostic plots, which is the dominant cost) -- the GLM-by-rep logic itself is unchanged. Added two small PROC PRINTs of the kept datasets to make the run's result visible."
+}

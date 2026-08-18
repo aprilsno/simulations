@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_hw10_logistic_freq",
+  "source_file": "HW10/HW10.sas",
+  "source_blob_sha": "331ea144ed8ef4a5821570fd904ab6ee3ee42001",
+  "source_commit": "0f874747edf5d7087fa85f0c31e6d0b0f7efe064",
+  "notes": "HW10: PROC FREQ crosstab of a breastfeeding indicator against case status, PROC LOGISTIC modeling case status on bfany/age/kcal, and a PROC POWER twosamplemeans calculation. The original script read an external case-control dataset via 'libname data \"...\"; set data.hw10_casecont;' pointing at a local path outside the repo. This bundle substitutes a small synthetic dataset (20 fabricated rows matching the case/bfany/age/kcal schema; no real subject data used) so the PROC FREQ/LOGISTIC/POWER analysis code runs unmodified against representative data."
+}
